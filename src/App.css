@@ -1,38 +1,15 @@
-.App {
-  text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
-}
-
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
-}
+body { margin: 0; font-family: Arial, sans-serif; }
+.product-grid { display: grid; gap: 20px; padding: 20px; text-align: center; }
+.product-list { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; }
+.product-card { border: 1px solid #ddd; padding: 15px; width: 250px; border-radius: 8px; }
+.product-image { width: 100%; height: 200px; object-fit: cover; }
+.get-started-button { background-color: #4CAF50; color: white; padding: 15px 30px; font-size: 18px; border: none; cursor: pointer; margin-top: 20px; }
+.landing-page { text-align: center; padding-top: 50px; height: 100vh; background-image: url('https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?w=1000'); background-size: cover; color: white; text-shadow: 2px 2px 4px #000; }
+.cart-container { padding: 20px; max-width: 800px; margin: auto; }
+.cart-item { display: flex; align-items: center; justify-content: space-between; margin-bottom: 20px; border-bottom: 1px solid #ccc; padding-bottom: 10px; }
+.cart-item-image { width: 80px; height: 80px; object-fit: cover; }
+.landing_content{ background: rgba(0,0,0,0.5); display: inline-block; padding: 40px; border-radius: 15px; }
+.product-button { background-color: #4CAF50; color: white; border: none; padding: 10px; cursor: pointer; width: 100%; margin-top: 10px; }
+.product-button.added-to-cart { background-color: #ccc; cursor: not-allowed; }
+.cart-item-button { padding: 5px 10px; background: #ddd; border: none; cursor: pointer; margin: 0 5px; }
+.cart-item-delete { background: red; color: white; border: none; padding: 5px 10px; cursor: pointer; border-radius: 4px; }
